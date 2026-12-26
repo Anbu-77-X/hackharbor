@@ -1,0 +1,179 @@
+{
+  "started": "2026-12-26T10:39:20Z",
+  "stages": {
+    "migrate": {
+      "ok": true,
+      "seconds": 0.0
+    },
+    "seeds": {
+      "ok": true,
+      "seconds": 1.5
+    },
+    "poll": {
+      "ok": true,
+      "seconds": 2.1,
+      "checked": 162,
+      "failed": 0,
+      "new_videos": 6
+    },
+    "community": {
+      "ok": true,
+      "seconds": 22.3,
+      "mentions": 38,
+      "new_videos": 5
+    },
+    "search": {
+      "ok": true,
+      "seconds": 0.3,
+      "searches": 1,
+      "new_videos": 7
+    },
+    "hydrate": {
+      "ok": true,
+      "seconds": 0.2,
+      "hydrated": 41
+    },
+    "judge": {
+      "ok": true,
+      "seconds": 1.1,
+      "rejected": 38,
+      "waiting": 2,
+      "published": 1,
+      "review": 0,
+      "deferred": 0,
+      "judged_by_ai": 0
+    },
+    "refresh": {
+      "ok": true,
+      "seconds": 4.5,
+      "refreshed": 118,
+      "removed": 2,
+      "after_rejected": 1,
+      "after_waiting": 0,
+      "after_published": 117,
+      "after_review": 0,
+      "after_deferred": 0,
+      "after_judged_by_ai": 0
+    },
+    "discover": {
+      "ok": true,
+      "seconds": 3.0,
+      "evaluated": 3,
+      "videos_from_new_channels": 15
+    },
+    "backfill": {
+      "ok": true,
+      "seconds": 4.5,
+      "queued_from_archives": 121
+    },
+    "playlists": {
+      "ok": true,
+      "seconds": 0.0,
+      "channels": 0,
+      "playlists": 0,
+      "new_videos": 0,
+      "requeued": 0
+    },
+    "hydrate_more": {
+      "ok": true,
+      "seconds": 0.1,
+      "hydrated": 12
+    },
+    "judge_more": {
+      "ok": true,
+      "seconds": 6.6,
+      "rejected": 92,
+      "waiting": 1,
+      "published": 40,
+      "review": 0,
+      "deferred": 0,
+      "judged_by_ai": 0
+    },
+    "forget": {
+      "ok": true,
+      "seconds": 0.1,
+      "forgotten": 0
+    },
+    "publish": {
+      "ok": true,
+      "seconds": 78.6,
+      "generated": "2026-12-26T10:40:10Z",
+      "videos": 40582,
+      "by_category": {
+        "bounty": 10663,
+        "ai": 5374,
+        "red": 7670,
+        "cloud": 5112,
+        "exploit": 6650,
+        "blue": 8899,
+        "crypto": 3370,
+        "hardware": 2091,
+        "ctf": 7259,
+        "basics": 10508
+      },
+      "channels_watched": 1061
+    }
+  },
+  "sources": {
+    "channels": "162/162 feeds read",
+    "hacker_news": "ok (9)",
+    "lobsters": "ok (25)",
+    "reddit": "failed: reddit is refusing requests from this runner",
+    "mastodon": "ok (4)",
+    "hn_backfill": "done, 0 about security"
+  },
+  "seeds_unresolved": [
+    "Arcanum Information Security",
+    "BSides Las Vegas",
+    "Insomni'hack",
+    "Ekoparty",
+    "USENIX",
+    "RSA Conference",
+    "8kSec Academy"
+  ],
+  "rss_ok_share": 1.0,
+  "channels_evaluated": [
+    "Gabriel Odusanya | Cybersecurity: watched (100% on topic)",
+    "Engineering Leadership Lab: occasional (18% on topic)",
+    "MetaBlock Hacks: watched (82% on topic)"
+  ],
+  "featured_candidates": 0,
+  "channel_changes": [],
+  "published": {
+    "generated": "2026-12-26T10:40:10Z",
+    "videos": 40582,
+    "by_category": {
+      "bounty": 10663,
+      "ai": 5374,
+      "red": 7670,
+      "cloud": 5112,
+      "exploit": 6650,
+      "blue": 8899,
+      "crypto": 3370,
+      "hardware": 2091,
+      "ctf": 7259,
+      "basics": 10508
+    },
+    "channels_watched": 1061
+  },
+  "quota": {
+    "day": "2026-12-26",
+    "units": 165,
+    "searches": 1,
+    "exhausted": false
+  },
+  "judge_calls": 0,
+  "finished": "2026-12-26T10:41:24Z",
+  "totals": {
+    "published": 40582,
+    "rejected": 331541,
+    "maturing": 347,
+    "review": 325,
+    "hydrated": 0,
+    "new": 0
+  },
+  "health": {
+    "bad_run": false,
+    "bad_runs_in_a_row": 0
+  }
+}
